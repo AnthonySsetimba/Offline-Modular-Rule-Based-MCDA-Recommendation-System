@@ -1,0 +1,6 @@
+{
+  "status": "FALLBACK - rank-order-centroid weights from one supervisor-validated ranking (Chapter 3 fallback). Confirm the ranking with your supervisor.",
+  "method": "roc",
+  "criteria": ["proximity", "urgency", "shelf_life_slack", "recipient_size"],
+  "ranking": ["urgency", "recipient_size", "proximity", "shelf_life_slack"]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "ILLUSTRATIVE ONLY - invented judgements for testing. Replace with real expert elicitation before reporting any result.",
+  "method": "bwm",
+  "cr_threshold": 0.25,
+  "criteria": ["proximity", "urgency", "shelf_life_slack", "recipient_size"],
+  "experts": [
+    {"id": "E1", "best": "urgency", "worst": "shelf_life_slack",
+     "best_to_others":  {"proximity": 3, "urgency": 1, "shelf_life_slack": 6, "recipient_size": 2},
+     "others_to_worst": {"proximity": 2, "urgency": 6, "shelf_life_slack": 1, "recipient_size": 3}},
+    {"id": "E2", "best": "urgency", "worst": "proximity",
+     "best_to_others":  {"proximity": 5, "urgency": 1, "shelf_life_slack": 3, "recipient_size": 2},
+     "others_to_worst": {"proximity": 1, "urgency": 5, "shelf_life_slack": 2, "recipient_size": 3}},
+    {"id": "E3", "best": "recipient_size", "worst": "shelf_life_slack",
+     "best_to_others":  {"proximity": 2, "urgency": 2, "shelf_life_slack": 5, "recipient_size": 1},
+     "others_to_worst": {"proximity": 3, "urgency": 3, "shelf_life_slack": 1, "recipient_size": 5}},
+    {"id": "E4", "best": "urgency", "worst": "shelf_life_slack",
+     "best_to_others":  {"proximity": 2, "urgency": 1, "shelf_life_slack": 7, "recipient_size": 3},
+     "others_to_worst": {"proximity": 3, "urgency": 7, "shelf_life_slack": 1, "recipient_size": 2}},
+    {"id": "E5", "best": "proximity", "worst": "recipient_size",
+     "best_to_others":  {"proximity": 1, "urgency": 2, "shelf_life_slack": 3, "recipient_size": 6},
+     "others_to_worst": {"proximity": 6, "urgency": 4, "shelf_life_slack": 2, "recipient_size": 1}}
+  ]
+}
