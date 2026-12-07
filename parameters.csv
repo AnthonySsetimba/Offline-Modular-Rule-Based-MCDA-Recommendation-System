@@ -1,0 +1,9 @@
+parameter,symbol,value,unit,note
+avg_speed,v,35,km/h,starting value; calibrate with logistics expert
+driving_hours_per_day,h,8,hours,single-driver day
+handling_allowance,tau,0.5,days,loading and unloading
+shelf_life_buffer,b,1,days,margin for delay
+min_dispatch,m_disp,500,kg,smallest practical dispatch; calibrate
+min_share_of_need,rho,0.1,fraction,avoids trivial matches
+slack_cap,sigma_max,30,days,caps shelf-life slack in scoring
+time_critical_horizon,H,7,days,lots with shelf life <= H are time-critical

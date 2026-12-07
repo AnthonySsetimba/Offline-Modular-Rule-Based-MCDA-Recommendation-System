@@ -1,0 +1,15 @@
+lot_id,source_town,region,food_type,quantity_kg,shelf_life_days
+L01,Soroti,Teso,maize_grain,24000,120
+L02,Soroti,Teso,sorghum_millet,9000,150
+L03,Kumi,Teso,maize_grain,15000,100
+L04,Serere,Teso,beans,7000,110
+L05,Katakwi,Teso,sorghum_millet,6000,140
+L06,Kumi,Teso,fresh_vegetables,3500,4
+L07,Serere,Teso,fresh_fruit,2500,6
+L08,Mbale,Elgon,maize_grain,20000,130
+L09,Mbale,Elgon,beans,10000,120
+L10,Sironko,Elgon,cassava_flour,8000,90
+L11,Sironko,Elgon,fresh_vegetables,3000,2
+L12,Kapchorwa,Elgon,beans,6000,100
+L13,Kapchorwa,Elgon,maize_grain,12000,110
+L14,Katakwi,Teso,cassava_flour,5000,75
